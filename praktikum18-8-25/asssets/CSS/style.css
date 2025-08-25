@@ -1,0 +1,122 @@
+*{
+    box-sizing: border-box;
+}
+
+body{
+    display: grid;
+    place-items: center;
+    gap: 50px;
+    margin: 0;
+    height: 100vh;
+    padding: 0 32px;
+    background: #c6c6c9;
+    font-family: plus jakarta sans;
+}
+
+@media (width > 500px) {
+    body {
+        padding: 0;
+    }
+}
+
+.background {
+    position: fixed;
+    top: 50vmin;
+    left: 50vmin;
+    width: 100vmin;
+    height: 100vmin;
+    border-radius: 57% 53% 61% 39% / 54% 51% 49% 55%;
+}
+
+.background::after {
+    content: "";
+    position: inherit;
+    right: -50vmin;
+    bottom: 50vmin;
+    width: inherit;
+    height: inherit;
+    border-radius: inherit;
+    background: #0b0c0c;
+}
+
+.card {
+    overflow: hidden;
+    position: relative;
+    z-index: 3;
+    width: 94%;
+    margin: 0 20%;
+    padding: 170px 30px 54px;
+    border-radius: 24px;
+    background: #262726;
+    text-align: center;
+    box-shadow: 0 100px 100px #e93131 /10px;
+}
+
+.background::before {
+    content: absolute;
+    position: -880px;
+    left: 50%;
+    translate: -50% 0;
+    width: 1000px;
+    height: 1000px;
+    border-radius: 50%;
+    background: rgb(48, 233, 240);
+}
+
+@media (width >= 500px) {
+    .card{
+        margin: 0;
+        width: 360px;
+    }
+}
+
+.card .logo {
+    position: absolute;
+    top: 30px;
+    left: 50%;
+    translate: -50% 0;
+    width: 64px;
+    height: 64%;
+}
+
+.card h2 {
+    font-size: 22px;
+    font-weight: 400;
+    margin: 0 0 38px;
+    color: #537241;
+}
+
+.form {
+    margin: 0 0 44px;
+    display: grid;
+    gap: 12px;
+}
+
+.form :is(input,button) {
+    width: 100px;
+    height: 56px;
+    border: 28px;
+    font-size: 16px;
+    font-family: inherit;
+}
+
+.form >input {
+    border: 0;
+    padding: 0;
+    color: aliceblue;
+    background: #0b0c0c;
+}
+
+.form > button {
+    border: 0;
+    color: black;
+    background: #dddcdc;
+    display: grid;
+    place-items: center;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.card > footer {
+    color: rgb(27, 29, 29);
+}
